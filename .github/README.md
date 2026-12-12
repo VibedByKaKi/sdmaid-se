@@ -1,3 +1,11 @@
+[![](https://shields.kaki87.net/github/stars/d4rken-org/sdmaid-se?label=upstream)](https://github.com/d4rken-org/sdmaid-se)
+
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/sdmaid-se)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/sdmaid-se)](https://github.com/VibedByKaKi/sdmaid-se)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/sdmaid-se)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/sdmaid-se?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/sdmaid-se)
+
 # VibedByKaKi/sdmaid-se
 
 Personal fork of [SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se). Pro tools are unlocked; no Play purchase or GitHub Sponsors hop required.
